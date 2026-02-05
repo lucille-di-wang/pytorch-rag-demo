@@ -1,0 +1,6 @@
+import { D as e, i as o } from "./main-DrmsW4Vm.js";
+import "https://cdn.jsdelivr.net/npm/react@18.3.1/+esm";
+export {
+  e as DEFAULT_HIGHLIGHT_COLOR,
+  o as initializeWidget
+};
